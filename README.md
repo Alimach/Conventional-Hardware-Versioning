@@ -1,4 +1,4 @@
-# Conventional-Hardware-Versioning
+# Conventional-Hardware-Versioning v1.0.0
 
 Соглашение о версионировании проектов при разработке аппаратного обеспечения
 
